@@ -1,7 +1,10 @@
 const phrases = [
   "full-stack web applications.",
   "secure Flask & SQLite systems.",
-  "clean Bootstrap interfaces."
+  "clean Bootstrap interfaces.",
+  "eye-catching graphic designs.",
+  "reliable IT support workflows.",
+  "stable networking setups."
 ];
 
 const el = document.getElementById("typewriter");
