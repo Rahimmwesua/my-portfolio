@@ -52,6 +52,18 @@ const DEMOS = {
       { type: "video", src: "assets/demos/nexus-hub/demo.mp4", label: "Full screen recording (with voiceover)" }
     ]
   },
+  "graphic-design": {
+    title: "Graphic Design Showcase",
+    subtitle: "Custom visuals, social media graphics, and branded artwork.",
+    note: "A short narrated slideshow plus the full-size designs below.",
+    items: [
+      { type: "video", src: "assets/demos/graphic-design/demo.mp4", label: "Design showcase (with voiceover)" },
+      { type: "image", src: "assets/demos/graphic-design/design-1.webp", alt: "Graphic design 1", label: "Design 1" },
+      { type: "image", src: "assets/demos/graphic-design/design-2.webp", alt: "Graphic design 2", label: "Design 2" },
+      { type: "image", src: "assets/demos/graphic-design/design-3.webp", alt: "Graphic design 3", label: "Design 3" },
+      { type: "image", src: "assets/demos/graphic-design/design-4.webp", alt: "Graphic design 4", label: "Design 4" }
+    ]
+  },
   "smart-transit": {
     title: "Smart Transit (STMS)",
     subtitle: "Bus ticketing and route search system.",
