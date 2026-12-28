@@ -38,10 +38,15 @@ const DEMOS = {
   },
   "nexus-hub": {
     title: "Nexus Hub (HRMS)",
-    subtitle: "HR and staff management with admin control center.",
-    note: "Screen recording of the Nexus Hub HRMS.",
+    subtitle: "Role-based HR platform with employee directory, attendance, leave, payroll, analytics, and audit logs.",
+    note: "A quick narrated screenshot overview plus the full screen recording of Nexus Hub HRMS.",
     items: [
-      { type: "video", src: "assets/demos/nexus-hub/demo.mp4", label: "Nexus Hub walkthrough" }
+      { type: "video", src: "assets/demos/nexus-hub/screenshots.mp4", label: "Quick screenshot overview (with voiceover)" },
+      { type: "image", src: "assets/demos/nexus-hub/shot-1.png", alt: "Nexus Hub screenshot 1", label: "Screenshot 1" },
+      { type: "image", src: "assets/demos/nexus-hub/shot-2.png", alt: "Nexus Hub screenshot 2", label: "Screenshot 2" },
+      { type: "image", src: "assets/demos/nexus-hub/shot-3.png", alt: "Nexus Hub screenshot 3", label: "Screenshot 3" },
+      { type: "image", src: "assets/demos/nexus-hub/shot-4.png", alt: "Nexus Hub screenshot 4", label: "Screenshot 4" },
+      { type: "video", src: "assets/demos/nexus-hub/demo.mp4", label: "Full screen recording (with voiceover)" }
     ]
   },
   "smart-transit": {
